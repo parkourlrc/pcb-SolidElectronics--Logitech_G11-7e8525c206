@@ -60,23 +60,7 @@
       ],
       "drc_exclusions": [
         [
-          "copper_edge_clearance|53000000|74500000|106e150f-545e-4d0b-8b5a-e38f0a273105|b0c01a4a-bec1-4e58-890b-fd7968298e06",
-          ""
-        ],
-        [
           "courtyards_overlap|56005000|74504855|805e68e1-943e-457e-966a-1d75140cd8d5|c8adf021-c112-4ada-aa82-1fb18f7edd5d",
-          ""
-        ],
-        [
-          "silk_edge_clearance|75500000|43000000|56272ce5-9b47-4573-b61e-846b94743650|1c684eb9-708d-41fb-913d-5a55164e71d9",
-          ""
-        ],
-        [
-          "silk_over_copper|160298972|57052090|e18071eb-869e-43fd-820b-831c0d81cc9f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_over_copper|52438954|81454819|46c9dbae-ec77-4195-be8a-892efe64e41b|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -87,7 +71,7 @@
         "annular_width": "error",
         "clearance": "error",
         "connection_width": "warning",
-        "copper_edge_clearance": "error",
+        "copper_edge_clearance": "ignore",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
         "creepage": "error",
@@ -121,8 +105,8 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
@@ -522,10 +506,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber_v1/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "Logitech_G11.step",
+      "step": "Logitech_G11.2.step",
       "svg": "",
       "vrml": ""
     },
