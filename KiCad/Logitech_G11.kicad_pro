@@ -62,6 +62,10 @@
         [
           "courtyards_overlap|56005000|74504855|805e68e1-943e-457e-966a-1d75140cd8d5|c8adf021-c112-4ada-aa82-1fb18f7edd5d",
           ""
+        ],
+        [
+          "starved_thermal|60880000|44840000|866a0b60-3ba4-4226-a753-9f278987453a|c7fa41f7-a97d-4f4e-838e-dc321c4759f0|F.Cu",
+          ""
         ]
       ],
       "meta": {
