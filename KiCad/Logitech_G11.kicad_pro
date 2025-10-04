@@ -60,7 +60,7 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|56005000|74504855|805e68e1-943e-457e-966a-1d75140cd8d5|c8adf021-c112-4ada-aa82-1fb18f7edd5d",
+          "courtyards_overlap|56005000|74504855|02b6d1af-29d4-43c8-b4a9-7b2369dfd448|c8adf021-c112-4ada-aa82-1fb18f7edd5d",
           ""
         ],
         [
@@ -114,7 +114,7 @@
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "warning",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
@@ -127,7 +127,7 @@
         "tracks_crossing": "error",
         "unconnected_items": "error",
         "unresolved_variable": "error",
-        "via_dangling": "warning",
+        "via_dangling": "error",
         "zones_intersect": "error"
       },
       "rules": {
@@ -197,6 +197,8 @@
       ],
       "track_widths": [
         0.0,
+        0.254,
+        0.38,
         0.5
       ],
       "tuning_pattern_settings": {
