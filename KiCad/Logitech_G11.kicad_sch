@@ -5836,6 +5836,18 @@
 		(uuid "c50503e4-df61-4063-9caa-837eeed70eeb")
 	)
 	(junction
+		(at 242.57 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8049679-74b5-4ead-ada2-b8cccfb9e729")
+	)
+	(junction
+		(at 242.57 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8f6fd53-e890-4aae-9b78-bd7f290e96a6")
+	)
+	(junction
 		(at 26.67 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8264,6 +8276,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 148.59) (xy 120.65 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a021f9f-a150-4d57-8bf4-68865efca1d0")
+	)
+	(wire
+		(pts
 			(xy 240.03 26.67) (xy 243.84 26.67)
 		)
 		(stroke
@@ -9211,6 +9233,16 @@
 			(type default)
 		)
 		(uuid "6c446961-d963-4c4d-9ff0-2a3d0cad222b")
+	)
+	(wire
+		(pts
+			(xy 130.81 148.59) (xy 129.54 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c55dc2e-4ea8-4bd0-8795-a1bd72d7ad95")
 	)
 	(bus
 		(pts
@@ -12353,7 +12385,7 @@
 		(uuid "05f311b2-1a97-4620-9622-f597523de57b")
 	)
 	(label "ROW14"
-		(at 168.91 52.07 0)
+		(at 168.91 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12423,7 +12455,7 @@
 		(uuid "0c3a6edb-6ee7-4b11-afa0-77020f86860b")
 	)
 	(label "COL25"
-		(at 171.45 83.82 0)
+		(at 171.45 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12453,7 +12485,7 @@
 		(uuid "0f1cc33f-2242-468a-8ba6-eb1f7f98205a")
 	)
 	(label "ROW20"
-		(at 168.91 34.29 0)
+		(at 168.91 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12463,7 +12495,7 @@
 		(uuid "0f4618ef-0057-470e-8bc7-23b225f92b80")
 	)
 	(label "COL21"
-		(at 171.45 104.14 0)
+		(at 171.45 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12543,7 +12575,7 @@
 		(uuid "1fb540cc-b191-4787-ad37-ab5c43ad9e5f")
 	)
 	(label "COL24"
-		(at 171.45 86.36 0)
+		(at 171.45 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12643,7 +12675,7 @@
 		(uuid "2ffdab9a-2a3a-4dc8-9a8b-85eae014ebf1")
 	)
 	(label "ROW22"
-		(at 168.91 29.21 0)
+		(at 168.91 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12793,7 +12825,7 @@
 		(uuid "53bac9a4-2c41-45a9-9109-8aaf95ce2768")
 	)
 	(label "COL26"
-		(at 171.45 81.28 0)
+		(at 171.45 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12803,7 +12835,7 @@
 		(uuid "558cdec7-946d-4fcc-b0ff-f7fd7f09a2e7")
 	)
 	(label "COL16"
-		(at 171.45 101.6 0)
+		(at 171.45 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12833,7 +12865,7 @@
 		(uuid "59eade07-e6d0-42f3-ae31-5c476f241968")
 	)
 	(label "ROW13"
-		(at 168.91 49.53 0)
+		(at 168.91 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12853,7 +12885,7 @@
 		(uuid "5d906db4-86cd-408e-8344-0dc16fb42ac1")
 	)
 	(label "COL18"
-		(at 171.45 111.76 0)
+		(at 171.45 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12923,7 +12955,7 @@
 		(uuid "65a0f802-e3eb-4896-ba57-d7c8daeeda32")
 	)
 	(label "COL30"
-		(at 171.45 96.52 0)
+		(at 171.45 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12933,7 +12965,7 @@
 		(uuid "663d323c-ead2-4e55-8c34-73b411cf0d3f")
 	)
 	(label "COL17"
-		(at 171.45 106.68 0)
+		(at 171.45 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13033,7 +13065,7 @@
 		(uuid "7caff445-5d1d-4794-b068-55037c3516ff")
 	)
 	(label "COL20"
-		(at 171.45 99.06 0)
+		(at 171.45 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13053,7 +13085,7 @@
 		(uuid "7f923725-0435-4a16-b342-43c37b5f421e")
 	)
 	(label "ROW12"
-		(at 168.91 46.99 0)
+		(at 168.91 29.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13063,7 +13095,7 @@
 		(uuid "80b7852f-65f6-4c3e-9dd1-5b979baea515")
 	)
 	(label "COL23"
-		(at 171.45 114.3 0)
+		(at 171.45 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13093,7 +13125,7 @@
 		(uuid "85c70b95-1924-4050-ac74-a32f99a57346")
 	)
 	(label "COL27"
-		(at 171.45 78.74 0)
+		(at 171.45 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13103,7 +13135,7 @@
 		(uuid "86956d7b-a192-4d09-b413-e949c163bd52")
 	)
 	(label "ROW15"
-		(at 168.91 54.61 0)
+		(at 168.91 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13183,7 +13215,7 @@
 		(uuid "9452d20b-3b42-4a10-a87c-eb1654d0ac36")
 	)
 	(label "COL22"
-		(at 171.45 109.22 0)
+		(at 171.45 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13323,7 +13355,7 @@
 		(uuid "b2abf3d2-fd54-4460-ad21-5de12a550f22")
 	)
 	(label "COL19"
-		(at 171.45 116.84 0)
+		(at 171.45 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13393,7 +13425,7 @@
 		(uuid "b9b2fc06-3dbf-4fc4-853e-96fb59ab6641")
 	)
 	(label "ROW23"
-		(at 168.91 26.67 0)
+		(at 168.91 46.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13423,7 +13455,7 @@
 		(uuid "bc7f5a7e-3b17-4a0b-a754-97ebc22cafbb")
 	)
 	(label "ROW21"
-		(at 168.91 31.75 0)
+		(at 168.91 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13543,7 +13575,7 @@
 		(uuid "d1f868cf-2988-4229-84a9-17e1673d9056")
 	)
 	(label "COL31"
-		(at 171.45 91.44 0)
+		(at 171.45 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13663,7 +13695,7 @@
 		(uuid "ec92a50f-5564-494e-95a1-d332354f4da3")
 	)
 	(label "COL29"
-		(at 171.45 88.9 0)
+		(at 171.45 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13673,7 +13705,7 @@
 		(uuid "ef483361-6ce1-491a-9e9c-1fd6da3f91e2")
 	)
 	(label "COL28"
-		(at 171.45 93.98 0)
+		(at 171.45 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15282,7 +15314,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 34.29 180)
+		(at 181.61 54.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15291,7 +15323,7 @@
 		(fields_autoplaced yes)
 		(uuid "13132582-8e00-407f-9ec6-7d75d934fd9f")
 		(property "Reference" "D21"
-			(at 181.61 27.94 0)
+			(at 181.61 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15299,7 +15331,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 30.48 0)
+			(at 181.61 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15307,7 +15339,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 29.845 0)
+			(at 181.61 50.165 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15316,7 +15348,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 34.29 0)
+			(at 181.61 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15325,7 +15357,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 34.29 0)
+			(at 181.61 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15334,7 +15366,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 34.29 0)
+			(at 181.61 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15343,7 +15375,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 34.29 0)
+			(at 181.61 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15368,7 +15400,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 46.99 180)
+		(at 181.61 29.21 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15376,7 +15408,7 @@
 		(dnp no)
 		(uuid "131e5c6b-33fb-405b-9566-22189ff025ef")
 		(property "Reference" "D13"
-			(at 181.61 40.64 0)
+			(at 181.61 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15384,7 +15416,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 43.18 0)
+			(at 181.61 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15392,7 +15424,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 42.545 0)
+			(at 181.61 24.765 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15401,7 +15433,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 46.99 0)
+			(at 181.61 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15410,7 +15442,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 46.99 0)
+			(at 181.61 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15419,7 +15451,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 46.99 0)
+			(at 181.61 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15428,7 +15460,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 46.99 0)
+			(at 181.61 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15588,7 +15620,75 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 120.65 148.59 270)
+		(at 242.57 119.38 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14d45f56-fc97-4f43-ba88-f886576938b8")
+		(property "Reference" "TP3"
+			(at 237.49 120.6501 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "~"
+			(at 237.49 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 242.57 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 242.57 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9f9af868-1ebc-4784-9ce6-ec2f100368f1")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 130.81 148.59 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15596,7 +15696,7 @@
 		(dnp no)
 		(uuid "14fc307f-ab9e-4aa0-aef9-977ebda67336")
 		(property "Reference" "TP1"
-			(at 125.73 147.3199 90)
+			(at 135.89 147.3199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15606,7 +15706,7 @@
 			)
 		)
 		(property "Value" "RGB"
-			(at 125.73 148.59 90)
+			(at 135.89 148.59 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15615,7 +15715,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 120.65 153.67 0)
+			(at 130.81 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15624,7 +15724,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 120.65 153.67 0)
+			(at 130.81 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15633,7 +15733,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 120.65 148.59 0)
+			(at 130.81 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15680,7 +15780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm"
+		(property "Footprint" "Package_SO:JEITA_SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 106.68 38.1 0)
 			(effects
 				(font
@@ -17316,7 +17416,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 49.53 180)
+		(at 181.61 34.29 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17324,7 +17424,7 @@
 		(dnp no)
 		(uuid "3851bc9e-d467-421f-93d7-327f079a47b9")
 		(property "Reference" "D14"
-			(at 181.61 43.18 0)
+			(at 181.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17332,7 +17432,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 45.72 0)
+			(at 181.61 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17340,7 +17440,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 45.085 0)
+			(at 181.61 29.845 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17349,7 +17449,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 49.53 0)
+			(at 181.61 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17358,7 +17458,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 49.53 0)
+			(at 181.61 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17367,7 +17467,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 49.53 0)
+			(at 181.61 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17376,7 +17476,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 49.53 0)
+			(at 181.61 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18243,7 +18343,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm"
+		(property "Footprint" "Package_SO:JEITA_SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 40.64 38.1 0)
 			(effects
 				(font
@@ -18483,7 +18583,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 31.75 180)
+		(at 181.61 52.07 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18492,7 +18592,7 @@
 		(fields_autoplaced yes)
 		(uuid "60b16ac2-9fee-438a-acea-03d7d56052d5")
 		(property "Reference" "D22"
-			(at 181.61 25.4 0)
+			(at 181.61 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18500,7 +18600,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 27.94 0)
+			(at 181.61 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18508,7 +18608,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 27.305 0)
+			(at 181.61 47.625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18517,7 +18617,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 31.75 0)
+			(at 181.61 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18526,7 +18626,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 31.75 0)
+			(at 181.61 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18535,7 +18635,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 31.75 0)
+			(at 181.61 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18544,7 +18644,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 31.75 0)
+			(at 181.61 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18719,7 +18819,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 52.07 180)
+		(at 181.61 31.75 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18728,7 +18828,7 @@
 		(fields_autoplaced yes)
 		(uuid "624766ed-52a4-4c23-8c4e-67799935be20")
 		(property "Reference" "D15"
-			(at 181.61 45.72 0)
+			(at 181.61 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18736,7 +18836,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 48.26 0)
+			(at 181.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18744,7 +18844,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 47.625 0)
+			(at 181.61 27.305 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18753,7 +18853,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 52.07 0)
+			(at 181.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18762,7 +18862,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 52.07 0)
+			(at 181.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18771,7 +18871,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 52.07 0)
+			(at 181.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18780,7 +18880,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 52.07 0)
+			(at 181.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20131,7 +20231,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 26.67 180)
+		(at 181.61 46.99 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20139,7 +20239,7 @@
 		(dnp no)
 		(uuid "7fb2a69d-ea9d-43d5-8cec-f780ce2444b4")
 		(property "Reference" "D24"
-			(at 181.61 20.32 0)
+			(at 181.61 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20147,7 +20247,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 22.86 0)
+			(at 181.61 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20155,7 +20255,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 22.225 0)
+			(at 181.61 42.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20164,7 +20264,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 26.67 0)
+			(at 181.61 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20173,7 +20273,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 26.67 0)
+			(at 181.61 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20182,7 +20282,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 26.67 0)
+			(at 181.61 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20191,7 +20291,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 26.67 0)
+			(at 181.61 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22283,7 +22383,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 29.21 180)
+		(at 181.61 49.53 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22292,7 +22392,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6cbab7e-d073-41c9-9b5e-9ea5a686658d")
 		(property "Reference" "D23"
-			(at 181.61 22.86 0)
+			(at 181.61 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22300,7 +22400,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 25.4 0)
+			(at 181.61 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22308,7 +22408,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 24.765 0)
+			(at 181.61 45.085 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22317,7 +22417,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 29.21 0)
+			(at 181.61 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22326,7 +22426,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 29.21 0)
+			(at 181.61 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22335,7 +22435,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 29.21 0)
+			(at 181.61 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22344,7 +22444,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 29.21 0)
+			(at 181.61 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22362,6 +22462,75 @@
 			(project "Logitech_G11"
 				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
 					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 125.73 148.59 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a84ad704-96ed-4bc4-964b-a5d54ff2eb45")
+		(property "Reference" "R41"
+			(at 125.73 142.24 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 125.73 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 125.73 146.812 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 125.73 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b4d09551-f56f-4bf1-9dff-b61e97fb9915")
+		)
+		(pin "2"
+			(uuid "79adc004-a912-48a1-831d-274d8c9abafe")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -24506,7 +24675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm"
+		(property "Footprint" "Package_SO:JEITA_SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 73.66 38.1 0)
 			(effects
 				(font
@@ -25232,7 +25401,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 181.61 54.61 180)
+		(at 181.61 26.67 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25241,7 +25410,7 @@
 		(fields_autoplaced yes)
 		(uuid "e213cf90-6bdb-4f46-8c28-c6b82c197ff0")
 		(property "Reference" "D16"
-			(at 181.61 48.26 0)
+			(at 181.61 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25249,7 +25418,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 181.61 50.8 0)
+			(at 181.61 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25257,7 +25426,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 181.61 50.165 0)
+			(at 181.61 22.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25266,7 +25435,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 181.61 54.61 0)
+			(at 181.61 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25275,7 +25444,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 181.61 54.61 0)
+			(at 181.61 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25284,7 +25453,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 181.61 54.61 0)
+			(at 181.61 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25293,7 +25462,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 181.61 54.61 0)
+			(at 181.61 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25623,7 +25792,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-3_TabPin2"
 			(at 245.11 113.665 0)
 			(effects
 				(font
@@ -25732,6 +25901,74 @@
 			(project "Logitech_G11"
 				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
 					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 242.57 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fc2f31b5-76d1-4132-8b71-b7cda5a3287f")
+		(property "Reference" "TP2"
+			(at 237.49 102.8701 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "~"
+			(at 237.49 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 242.57 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 242.57 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b77fa23e-af1d-42f6-956f-05e8ea9498a3")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
