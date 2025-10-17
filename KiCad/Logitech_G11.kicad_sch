@@ -7916,16 +7916,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 151.13) (xy 170.18 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27bbbf08-5173-4844-9a05-98aa23ac8b83")
-	)
-	(wire
-		(pts
 			(xy 123.19 151.13) (xy 120.65 151.13)
 		)
 		(stroke
@@ -8694,6 +8684,16 @@
 		)
 		(uuid "51f5cdea-b86b-4cf7-b8dc-c5c152aca6b5")
 	)
+	(wire
+		(pts
+			(xy 242.57 156.21) (xy 208.28 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52bd885a-f0f6-46d7-a220-96c114d6e6f8")
+	)
 	(bus
 		(pts
 			(xy 21.59 154.94) (xy 21.59 157.48)
@@ -8863,6 +8863,16 @@
 			(type default)
 		)
 		(uuid "5ead5941-8880-47de-be9a-549a5acac01f")
+	)
+	(wire
+		(pts
+			(xy 162.56 151.13) (xy 152.4 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f3989f0-ad6d-4f24-aa54-5486af4054b8")
 	)
 	(wire
 		(pts
@@ -9336,16 +9346,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 156.21) (xy 152.4 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72b9db7a-a61e-4d46-8c36-790169602671")
-	)
-	(wire
-		(pts
 			(xy 138.43 26.67) (xy 147.32 26.67)
 		)
 		(stroke
@@ -9403,16 +9403,6 @@
 			(type default)
 		)
 		(uuid "75f8782b-f060-420a-ab93-443200fd50dd")
-	)
-	(wire
-		(pts
-			(xy 152.4 153.67) (xy 184.15 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76328b7c-2bc1-42f4-8e6e-0db07c352797")
 	)
 	(bus
 		(pts
@@ -10166,6 +10156,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 153.67) (xy 208.28 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93bb99c8-5338-4a35-9b49-bb8bb9d13c85")
+	)
+	(wire
+		(pts
 			(xy 243.84 21.59) (xy 241.3 21.59)
 		)
 		(stroke
@@ -10303,16 +10303,6 @@
 			(type default)
 		)
 		(uuid "98d42fce-08db-4779-b1d7-2c1eacaf8e2a")
-	)
-	(wire
-		(pts
-			(xy 208.28 153.67) (xy 236.22 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99887825-fa5f-4720-8662-62a0adb058a2")
 	)
 	(bus
 		(pts
@@ -10676,16 +10666,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 158.75) (xy 264.16 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9d6c6b8-a249-4471-bed3-68b75b71abfe")
-	)
-	(wire
-		(pts
 			(xy 25.4 40.64) (xy 29.21 40.64)
 		)
 		(stroke
@@ -10693,6 +10673,16 @@
 			(type default)
 		)
 		(uuid "aa6165e6-44aa-49a8-b62a-385f7791ea28")
+	)
+	(wire
+		(pts
+			(xy 256.54 158.75) (xy 208.28 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa861781-0698-4007-b4b9-7301c63a68bc")
 	)
 	(bus
 		(pts
@@ -11026,16 +11016,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 156.21) (xy 250.19 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb235491-4a02-4430-a771-01e901beb753")
-	)
-	(wire
-		(pts
 			(xy 232.41 82.55) (xy 247.65 82.55)
 		)
 		(stroke
@@ -11123,6 +11103,16 @@
 			(type default)
 		)
 		(uuid "be473ee2-a858-4227-9b22-7cb631e5f1b4")
+	)
+	(wire
+		(pts
+			(xy 214.63 151.13) (xy 208.28 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec68627-8957-44ca-9259-2dcec9bb3279")
 	)
 	(wire
 		(pts
@@ -11586,6 +11576,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 153.67) (xy 152.4 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d60864e7-c948-4927-8840-f7b827b77e89")
+	)
+	(wire
+		(pts
 			(xy 138.43 36.83) (xy 147.32 36.83)
 		)
 		(stroke
@@ -12024,16 +12024,6 @@
 		)
 		(uuid "e9e0ebcc-fec2-4734-b8cd-d12a930706af")
 	)
-	(wire
-		(pts
-			(xy 208.28 151.13) (xy 222.25 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9e9046c-e628-4696-be00-d9aa9feff149")
-	)
 	(bus
 		(pts
 			(xy 196.85 34.29) (xy 196.85 36.83)
@@ -12223,6 +12213,16 @@
 			(type default)
 		)
 		(uuid "f7037e7f-455e-4f8d-8bdb-d058f98895ab")
+	)
+	(wire
+		(pts
+			(xy 190.5 156.21) (xy 152.4 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f71396a8-f73a-4e7e-943c-cd5ea53d9bc2")
 	)
 	(bus
 		(pts
@@ -15087,6 +15087,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 180.34 153.67 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "097aaa15-e530-406b-b2a2-45bf69087db6")
+		(property "Reference" "R43"
+			(at 180.34 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 180.34 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 180.34 151.892 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.34 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 180.34 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "16bbc286-2df2-4e9b-aecf-feff738093d4")
+		)
+		(pin "2"
+			(uuid "5a3c9781-3510-46a4-9950-7035404340ba")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148W")
 		(at 210.82 36.83 180)
 		(unit 1)
@@ -15307,6 +15376,75 @@
 			(project "Logitech_G11"
 				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 194.31 156.21 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "101eb48a-0d80-43de-9961-279d900d0ae9")
+		(property "Reference" "R44"
+			(at 194.31 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 194.31 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 194.31 154.432 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 194.31 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d62367e9-7084-47ca-8200-5e1b191fc2c4")
+		)
+		(pin "2"
+			(uuid "c0079c89-166f-4c39-8cdd-814cb8714b95")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -15991,6 +16129,75 @@
 			(project ""
 				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 166.37 151.13 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b018d5a-717a-44a9-9a58-986ed4e3edf0")
+		(property "Reference" "R42"
+			(at 166.37 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 166.37 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 166.37 149.352 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 166.37 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 166.37 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7c8e094c-a316-46c5-835a-4d5ea4aeea3a")
+		)
+		(pin "2"
+			(uuid "b1bef518-e7bc-4582-9c0d-ae1e1b34e42c")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -16833,6 +17040,75 @@
 			(project "Logitech_G11"
 				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
 					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 260.35 158.75 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e336189-8f89-42f5-88a9-ade84a33584a")
+		(property "Reference" "R48"
+			(at 260.35 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 260.35 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 260.35 156.972 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 260.35 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 260.35 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "431f72c5-eea9-4ae0-b8f0-77978bf51571")
+		)
+		(pin "2"
+			(uuid "c110f4c1-7e64-4366-8186-aa232664148c")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -22735,6 +23011,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 232.41 153.67 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abdf7cc2-5baf-4b2f-9b4b-fc0b462eadf4")
+		(property "Reference" "R46"
+			(at 232.41 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 232.41 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 232.41 151.892 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 232.41 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 232.41 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "de32fb6e-deda-495f-9db6-f5aa235fbd3f")
+		)
+		(pin "2"
+			(uuid "ea032a9c-8590-4f12-bbdf-d35a8021c758")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 73.66 55.88 0)
 		(unit 1)
@@ -24443,6 +24788,75 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 246.38 156.21 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d145da80-fecf-4cd4-8b75-0e230e10eee9")
+		(property "Reference" "R47"
+			(at 246.38 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 246.38 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 246.38 154.432 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 246.38 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 246.38 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2863d453-6ec8-4275-a574-3376bad4fce9")
+		)
+		(pin "2"
+			(uuid "33e663be-78f1-44ec-b0bb-4ca66559adb6")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 231.14 133.35 0)
 		(mirror y)
 		(unit 1)
@@ -25148,6 +25562,75 @@
 			(project "Logitech_G11"
 				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 151.13 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d97d3073-2291-4ef9-8327-5a97256bcf12")
+		(property "Reference" "R45"
+			(at 218.44 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 218.44 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 218.44 149.352 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 218.44 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "705a189e-0713-4dbc-b902-73050ebda93d")
+		)
+		(pin "2"
+			(uuid "68b1d1a4-e49c-4ed7-ae91-08bf3f00e927")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "R45")
 					(unit 1)
 				)
 			)
