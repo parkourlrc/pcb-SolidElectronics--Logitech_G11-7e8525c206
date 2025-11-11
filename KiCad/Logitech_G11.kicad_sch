@@ -5596,6 +5596,12 @@
 		(uuid "30317ab1-b8f4-40d2-bb68-72b00103a0c9")
 	)
 	(junction
+		(at 242.57 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "312b1e8f-65e3-42f5-b8b1-1c43d6c2e87e")
+	)
+	(junction
 		(at 57.15 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5708,6 +5714,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78f1f161-b6d2-4b51-959c-e8da306cb984")
+	)
+	(junction
+		(at 232.41 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7faf2e75-a9cc-4c11-ba71-66f69204a5f3")
 	)
 	(junction
 		(at 38.1 182.88)
@@ -8276,6 +8288,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 111.76) (xy 232.41 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3acdabcb-e2c5-465c-86fd-13dc366ad0d7")
+	)
+	(wire
+		(pts
 			(xy 240.03 26.67) (xy 243.84 26.67)
 		)
 		(stroke
@@ -9334,6 +9356,16 @@
 		)
 		(uuid "713fd70e-645d-4098-9a17-dff14c49afcc")
 	)
+	(wire
+		(pts
+			(xy 228.6 114.3) (xy 232.41 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71be58f3-c044-45ef-967b-9abb1d96aa9f")
+	)
 	(bus
 		(pts
 			(xy 168.91 78.74) (xy 168.91 81.28)
@@ -9926,6 +9958,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 118.11) (xy 228.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ba29b6f-d963-4211-9fa5-f1fbe5217704")
+	)
+	(wire
+		(pts
 			(xy 24.13 154.94) (xy 30.48 154.94)
 		)
 		(stroke
@@ -10163,6 +10205,16 @@
 			(type default)
 		)
 		(uuid "93bb99c8-5338-4a35-9b49-bb8bb9d13c85")
+	)
+	(wire
+		(pts
+			(xy 236.22 104.14) (xy 236.22 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "944b3f39-b4e7-44d0-bbad-9227380a1776")
 	)
 	(wire
 		(pts
@@ -10573,6 +10625,16 @@
 			(type default)
 		)
 		(uuid "a3f39910-12d7-4ed8-a53e-3fb3c75b06a7")
+	)
+	(wire
+		(pts
+			(xy 236.22 123.19) (xy 241.3 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a424c394-874d-4f78-bc77-4d3c21a84d05")
 	)
 	(bus
 		(pts
@@ -11244,6 +11306,16 @@
 		)
 		(uuid "c5796e3b-28e8-462c-b3d9-42615d8df868")
 	)
+	(wire
+		(pts
+			(xy 242.57 104.14) (xy 236.22 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5bc5547-86b1-43f7-bf06-70623a067b9d")
+	)
 	(bus
 		(pts
 			(xy 21.59 170.18) (xy 21.59 172.72)
@@ -11593,6 +11665,16 @@
 			(type default)
 		)
 		(uuid "d639fbbe-c676-43b8-8145-0987a095a782")
+	)
+	(wire
+		(pts
+			(xy 241.3 119.38) (xy 242.57 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7eeec04-3e68-4fed-9dfb-08bffb2ae512")
 	)
 	(wire
 		(pts
@@ -12173,6 +12255,16 @@
 			(type default)
 		)
 		(uuid "f42babb3-eefb-4e04-9c2c-9ea523b26f5b")
+	)
+	(wire
+		(pts
+			(xy 241.3 123.19) (xy 241.3 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4cc408e-526c-4604-9a99-b6ca0e97b93f")
 	)
 	(wire
 		(pts
@@ -13505,7 +13597,7 @@
 		(uuid "c4e8b103-5b76-4c39-a1d9-9b65cc1ad72c")
 	)
 	(label "ROW0"
-		(at 199.39 36.83 0)
+		(at 199.39 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13585,7 +13677,7 @@
 		(uuid "d22cd936-e019-48f7-b799-d4fc87ba1d0f")
 	)
 	(label "ROW3"
-		(at 199.39 44.45 0)
+		(at 199.39 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15157,7 +15249,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 210.82 36.83 180)
+		(at 210.82 44.45 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15166,7 +15258,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a6cfb63-5b96-4e1e-88c1-78db06555308")
 		(property "Reference" "D1"
-			(at 210.82 30.48 0)
+			(at 210.82 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15174,7 +15266,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 210.82 33.02 0)
+			(at 210.82 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15182,7 +15274,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 210.82 32.385 0)
+			(at 210.82 40.005 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15191,7 +15283,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 210.82 36.83 0)
+			(at 210.82 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15200,7 +15292,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 210.82 36.83 0)
+			(at 210.82 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15209,7 +15301,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 210.82 36.83 0)
+			(at 210.82 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15218,7 +15310,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 210.82 36.83 0)
+			(at 210.82 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16272,6 +16364,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 233.68 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20d570e5-3e76-46ce-86f6-8773cd7c46c7")
+		(property "Reference" "Q9"
+			(at 240.03 116.8399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 240.03 119.3799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 238.76 120.015 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 238.76 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 233.68 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a03a1d72-5612-4bf4-86a2-e5bfee9223b4")
+		)
+		(pin "2"
+			(uuid "d1018a21-cb8f-4a75-9c67-2b9fd062fa7b")
+		)
+		(pin "3"
+			(uuid "293b3db9-76d5-4627-b156-72b291e09806")
+		)
+		(instances
+			(project "Logitech_G11"
+				(path "/819beea9-d057-458c-b24f-3d36d4c80bb1"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 67.31 22.86 90)
 		(unit 1)
@@ -17116,7 +17284,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 210.82 44.45 180)
+		(at 210.82 36.83 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17125,7 +17293,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f5a44de-6b77-4bdb-a11c-ec514e876d12")
 		(property "Reference" "D4"
-			(at 210.82 38.1 0)
+			(at 210.82 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17133,7 +17301,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 210.82 40.64 0)
+			(at 210.82 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17141,7 +17309,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 210.82 40.005 0)
+			(at 210.82 32.385 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17150,7 +17318,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 210.82 44.45 0)
+			(at 210.82 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17159,7 +17327,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 210.82 44.45 0)
+			(at 210.82 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17168,7 +17336,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 210.82 44.45 0)
+			(at 210.82 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17177,7 +17345,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 210.82 44.45 0)
+			(at 210.82 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17553,16 +17721,16 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 247.65 101.6 0)
+		(at 247.65 104.14 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "369acfba-473c-469f-8201-5f241b437512")
 		(property "Reference" "J8"
-			(at 250.19 101.5999 0)
+			(at 250.19 104.1401 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17571,7 +17739,7 @@
 			)
 		)
 		(property "Value" "BACKLIGHT"
-			(at 250.19 104.1399 0)
+			(at 250.19 101.6001 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17580,7 +17748,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 247.65 101.6 0)
+			(at 247.65 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17589,7 +17757,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 247.65 101.6 0)
+			(at 247.65 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17598,7 +17766,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 247.65 101.6 0)
+			(at 247.65 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18946,6 +19114,7 @@
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x07")
 		(at 223.52 44.45 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18953,7 +19122,7 @@
 		(dnp no)
 		(uuid "61e27191-b8fa-4d31-accc-4e580be88fd3")
 		(property "Reference" "J10"
-			(at 226.06 43.1799 0)
+			(at 226.06 45.7201 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18962,7 +19131,7 @@
 			)
 		)
 		(property "Value" "macro_row_col"
-			(at 226.06 45.7199 0)
+			(at 226.06 43.1801 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25175,7 +25344,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 203.2 153.67 180)
+		(at 203.2 153.67 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25183,7 +25353,7 @@
 		(dnp no)
 		(uuid "d4021230-90b2-4331-b90b-8e41d06ec65e")
 		(property "Reference" "J6"
-			(at 203.2 139.7 0)
+			(at 203.2 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25191,7 +25361,7 @@
 			)
 		)
 		(property "Value" "MACRO_LED"
-			(at 203.2 142.24 0)
+			(at 203.2 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
